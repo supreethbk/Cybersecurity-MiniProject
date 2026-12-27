@@ -1,0 +1,2 @@
+# Nmap 7.99 scan initiated Sun Dec 27 02:16:40 2026 as: /usr/lib/nmap/nmap --privileged --script ftp-vsftpd-backdoor -p 21 -oN ftp_vuln.txt 192.168.56.102
+# Nmap done at Sun Dec 27 02:16:41 2026 -- 1 IP address (0 hosts up) scanned in 1.50 seconds
